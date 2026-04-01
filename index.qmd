@@ -1,0 +1,49 @@
+---
+title: "Transforming Finance Across the Continent"
+subtitle: "Strategic Advisory for the Next Generation of African Digital Banking"
+page-layout: full
+title-block-banner: "#004a99"
+---
+
+::: {.column-screen .text-center style="padding: 50px; background-color: #f8f9fa;"}
+# Leading the Digital Revolution in West Africa
+We bridge the gap between traditional banking and the future of FinTech. From regulatory navigation to SME lending infrastructure, we empower institutions to scale.
+:::
+
+## Our Core Expertise
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+### Digital Transformation
+Helping established banks migrate to cloud-native cores and mobile-first delivery models.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### Financial Inclusion
+Designing products specifically for the unbanked and underbanked populations in emerging markets.
+:::
+
+::: {.g-col-12 .g-col-md-4}
+### SME Lending Models
+Developing data-driven credit scoring and automated lending workflows for small businesses.
+:::
+
+:::
+
+---
+
+## Why African Markets?
+
+The African financial landscape is unique. With high mobile penetration and a rapidly growing youth population, the opportunity for digital-first banking is unparalleled. We specialize in:
+
+* **West African Regulatory Landscapes:** Navigating BCEAO and central bank frameworks.
+* **Mobile Money Integration:** Leveraging existing ecosystems for seamless banking.
+* **Cross-Border Settlements:** Solving the friction in regional trade.
+
+> "Our mission is to foster economic growth by ensuring every entrepreneur in Africa has a bank in their pocket."
+
+---
+
+## Ready to Scale?
+[Contact Our Consultants](mailto:info@adobel.com){.btn .btn-primary .btn-lg role="button"}

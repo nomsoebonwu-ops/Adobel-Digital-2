@@ -1,0 +1,18 @@
+/* Custom Brand Colors */
+.navbar {
+  background-color: #002d5a !important; /* Deep Navy */
+}
+
+h1, h2, h3 {
+  color: #004a99;
+  font-weight: 700;
+}
+
+.btn-primary {
+  background-color: #e67e22; /* African Sunset Orange for CTA */
+  border-color: #d35400;
+}
+
+.btn-primary:hover {
+  background-color: #d35400;
+}
